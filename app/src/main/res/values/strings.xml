@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab1</string>
+    <string name="fio">Трухар Андрей</string>
+    <string name="group">Т-423901-ИСТ</string>
+    <string name="hide_text_button">Показать/Скрыть текст</string>
+    <string name="hide_image_button"/>
+</resources>
